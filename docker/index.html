@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTF Web Server</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace;
+            background-color: #0a0a0a;
+            color: #00ff00;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            text-align: center;
+            border: 2px solid #00ff00;
+            padding: 30px;
+            border-radius: 10px;
+            background-color: #1a1a1a;
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.3);
+        }
+        .flag {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff6600;
+            text-shadow: 2px 2px 4px rgba(255, 102, 0, 0.5);
+            margin: 20px 0;
+        }
+        .ascii-art {
+            font-size: 12px;
+            line-height: 1;
+            white-space: pre;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="ascii-art">
+ _____ _____ _____ 
+|     |_   _|   __|
+|   --| | | |   __|
+|_____|_|_| |__|   
+        </div>
+        <h1>Congratulations!</h1>
+        <p>You found the obscure web port!</p>
+        <div class="flag">flag{obscure_ports_are_fun}</div>
+        <p>Keep exploring to find more flags...</p>
+    </div>
+</body>
+</html>
